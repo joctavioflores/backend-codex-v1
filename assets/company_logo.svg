@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="96" viewBox="0 0 320 96">
+  <rect width="320" height="96" rx="18" fill="#0F172A"/>
+  <rect x="18" y="18" width="60" height="60" rx="14" fill="#0EA5E9"/>
+  <path d="M36 36h24c6.627 0 12 5.373 12 12s-5.373 12-12 12H48v12H36V36z" fill="#F8FAFC"/>
+  <text x="96" y="42" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Backend Codex</text>
+  <text x="96" y="66" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#CBD5E1">Servicios corporativos para productos y cotizaciones</text>
+</svg>
